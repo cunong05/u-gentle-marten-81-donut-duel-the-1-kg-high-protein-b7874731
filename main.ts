@@ -6,9 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const RECIPE: string = `High-Protein Donuts (1 kg flour, ~24 rings)
 
-Dough: 1 kg high-protein flour, 12 g instant yeast, 110 g sugar, 12 g salt, 3 eggs (150 g), 430 ml warm milk (38°C), 80 g soft butter, 2 tsp vanilla.
+Dough: 1 kg high-protein flour, 12 g instant yeast, 110 g sugar, 12 g salt, 3 eggs (150 g), 430 ml warm milk (38°C), 80 g butter, 2 tsp vanilla.
 
-1. Whisk flour, yeast, sugar, salt. Add eggs, milk, vanilla; knead 6 min.
+1. Whisk flour, yeast, sugar, salt. Add eggs, milk, vanilla; knead 5 min, then rest 10 min so the flour relaxes.
 2. Work in butter bit by bit; knead 8-10 min until smooth and stretchy.
 3. Cover; rise 60-90 min at 26-28°C until doubled.
 4. Roll 1.5 cm thick; cut 8 cm rings. Proof 30-40 min until puffy; a poke springs back slowly.
@@ -16,7 +16,7 @@ Dough: 1 kg high-protein flour, 12 g instant yeast, 110 g sugar, 12 g salt, 3 eg
 
 Toppings: (a) Brown-butter glaze: 60 g browned butter, 180 g icing sugar, 3 tbsp milk; dip warm. (b) Cinnamon sugar: 120 g sugar + 2 tsp cinnamon; toss warm.
 
-Tips: 1) Hold oil at 175°C, fry 3-4 at a time; cool, crowded oil soaks in and makes greasy donuts. 2) Never rush the second proof; under-proofed donuts stay dense. 3) No extra flour when rolling; oil your hands instead, and glaze warm to stay soft.`;
+Tips: 1) Hold oil at 175°C, fry 3-4 at a time; cool, crowded oil soaks in and makes greasy donuts. 2) Never rush the second proof; under-proofed donuts stay dense. 3) No extra flour when rolling; oil your hands, glaze warm to stay soft.`;
 
 // Baker's check on the amounts (per 1 kg flour): yeast 1.2%, salt 1.2%,
 // sugar 11%, butter 8%, and milk + eggs give about 58% hydration —
